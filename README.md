@@ -35,7 +35,6 @@ npm install
 Set the required API keys:
 
 ```bash
-# [PLACEHOLDER: confirm exact env var names from your code]
 GOOGLE_PLACES_API_KEY=your_key_here
 ANTHROPIC_API_KEY=your_key_here
 ```
@@ -43,12 +42,8 @@ ANTHROPIC_API_KEY=your_key_here
 Run it:
 
 ```bash
-# [PLACEHOLDER: replace with the actual command, e.g. npm start / npx ts-node src/index.ts]
 npm start
 ```
 
 ## Notes
-
-- [PLACEHOLDER: optional — one line on a limitation or something you'd improve,
-  e.g. "Filtering relies on the website field in Places data, so businesses
-  with a social-only presence may slip through." Only keep this if it's true.]
+Filtering relies on the website field in Places data, so businesses with a social-only presence may slip through.
